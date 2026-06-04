@@ -1,0 +1,4 @@
+com\juaracoding\tests\CheckoutTest.class
+com\juaracoding\tests\LoginTest.class
+com\juaracoding\tests\SortTest.class
+com\juaracoding\utils\ExtentReportManager.class

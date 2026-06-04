@@ -1,0 +1,435 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="13" passed="13" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2026-06-04T16:45:17 ICT" name="SauceDemo Automation Suite" finished-at="2026-06-04T16:45:57 ICT" duration-ms="39702">
+    <groups>
+      <group name="regression">
+        <method signature="LoginTest.testLoginInvalidPassword()[pri:2, instance:com.juaracoding.tests.LoginTest@72967906]" name="testLoginInvalidPassword" class="com.juaracoding.tests.LoginTest"/>
+        <method signature="LoginTest.testLoginEmptyUsername()[pri:3, instance:com.juaracoding.tests.LoginTest@72967906]" name="testLoginEmptyUsername" class="com.juaracoding.tests.LoginTest"/>
+        <method signature="LoginTest.testLoginEmptyPassword()[pri:4, instance:com.juaracoding.tests.LoginTest@72967906]" name="testLoginEmptyPassword" class="com.juaracoding.tests.LoginTest"/>
+        <method signature="LoginTest.testLoginLockedOutUser()[pri:5, instance:com.juaracoding.tests.LoginTest@72967906]" name="testLoginLockedOutUser" class="com.juaracoding.tests.LoginTest"/>
+        <method signature="SortTest.testSortNameAToZ()[pri:3, instance:com.juaracoding.tests.SortTest@45752059]" name="testSortNameAToZ" class="com.juaracoding.tests.SortTest"/>
+        <method signature="SortTest.testSortPriceHighToLow()[pri:4, instance:com.juaracoding.tests.SortTest@45752059]" name="testSortPriceHighToLow" class="com.juaracoding.tests.SortTest"/>
+        <method signature="CheckoutTest.testCheckoutEmptyFirstName()[pri:2, instance:com.juaracoding.tests.CheckoutTest@7e6f74c]" name="testCheckoutEmptyFirstName" class="com.juaracoding.tests.CheckoutTest"/>
+        <method signature="CheckoutTest.testCheckoutEmptyPostalCode()[pri:3, instance:com.juaracoding.tests.CheckoutTest@7e6f74c]" name="testCheckoutEmptyPostalCode" class="com.juaracoding.tests.CheckoutTest"/>
+        <method signature="CheckoutTest.testCheckoutWithThreeProducts()[pri:4, instance:com.juaracoding.tests.CheckoutTest@7e6f74c]" name="testCheckoutWithThreeProducts" class="com.juaracoding.tests.CheckoutTest"/>
+      </group> <!-- regression -->
+      <group name="smoke">
+        <method signature="LoginTest.testLoginValidCredentials()[pri:1, instance:com.juaracoding.tests.LoginTest@72967906]" name="testLoginValidCredentials" class="com.juaracoding.tests.LoginTest"/>
+        <method signature="SortTest.testSortNameZToA()[pri:1, instance:com.juaracoding.tests.SortTest@45752059]" name="testSortNameZToA" class="com.juaracoding.tests.SortTest"/>
+        <method signature="SortTest.testSortPriceLowToHigh()[pri:2, instance:com.juaracoding.tests.SortTest@45752059]" name="testSortPriceLowToHigh" class="com.juaracoding.tests.SortTest"/>
+        <method signature="CheckoutTest.testCheckoutFullFlow()[pri:1, instance:com.juaracoding.tests.CheckoutTest@7e6f74c]" name="testCheckoutFullFlow" class="com.juaracoding.tests.CheckoutTest"/>
+      </group> <!-- smoke -->
+      <group name="sort">
+        <method signature="SortTest.testSortNameZToA()[pri:1, instance:com.juaracoding.tests.SortTest@45752059]" name="testSortNameZToA" class="com.juaracoding.tests.SortTest"/>
+        <method signature="SortTest.testSortPriceLowToHigh()[pri:2, instance:com.juaracoding.tests.SortTest@45752059]" name="testSortPriceLowToHigh" class="com.juaracoding.tests.SortTest"/>
+        <method signature="SortTest.testSortNameAToZ()[pri:3, instance:com.juaracoding.tests.SortTest@45752059]" name="testSortNameAToZ" class="com.juaracoding.tests.SortTest"/>
+        <method signature="SortTest.testSortPriceHighToLow()[pri:4, instance:com.juaracoding.tests.SortTest@45752059]" name="testSortPriceHighToLow" class="com.juaracoding.tests.SortTest"/>
+      </group> <!-- sort -->
+      <group name="login">
+        <method signature="LoginTest.testLoginValidCredentials()[pri:1, instance:com.juaracoding.tests.LoginTest@72967906]" name="testLoginValidCredentials" class="com.juaracoding.tests.LoginTest"/>
+        <method signature="LoginTest.testLoginInvalidPassword()[pri:2, instance:com.juaracoding.tests.LoginTest@72967906]" name="testLoginInvalidPassword" class="com.juaracoding.tests.LoginTest"/>
+        <method signature="LoginTest.testLoginEmptyUsername()[pri:3, instance:com.juaracoding.tests.LoginTest@72967906]" name="testLoginEmptyUsername" class="com.juaracoding.tests.LoginTest"/>
+        <method signature="LoginTest.testLoginEmptyPassword()[pri:4, instance:com.juaracoding.tests.LoginTest@72967906]" name="testLoginEmptyPassword" class="com.juaracoding.tests.LoginTest"/>
+        <method signature="LoginTest.testLoginLockedOutUser()[pri:5, instance:com.juaracoding.tests.LoginTest@72967906]" name="testLoginLockedOutUser" class="com.juaracoding.tests.LoginTest"/>
+      </group> <!-- login -->
+      <group name="checkout">
+        <method signature="CheckoutTest.testCheckoutFullFlow()[pri:1, instance:com.juaracoding.tests.CheckoutTest@7e6f74c]" name="testCheckoutFullFlow" class="com.juaracoding.tests.CheckoutTest"/>
+        <method signature="CheckoutTest.testCheckoutEmptyFirstName()[pri:2, instance:com.juaracoding.tests.CheckoutTest@7e6f74c]" name="testCheckoutEmptyFirstName" class="com.juaracoding.tests.CheckoutTest"/>
+        <method signature="CheckoutTest.testCheckoutEmptyPostalCode()[pri:3, instance:com.juaracoding.tests.CheckoutTest@7e6f74c]" name="testCheckoutEmptyPostalCode" class="com.juaracoding.tests.CheckoutTest"/>
+        <method signature="CheckoutTest.testCheckoutWithThreeProducts()[pri:4, instance:com.juaracoding.tests.CheckoutTest@7e6f74c]" name="testCheckoutWithThreeProducts" class="com.juaracoding.tests.CheckoutTest"/>
+      </group> <!-- checkout -->
+    </groups>
+    <test started-at="2026-06-04T16:45:17 ICT" name="Fitur 1 - Login Test" finished-at="2026-06-04T16:45:32 ICT" duration-ms="15256">
+      <class name="com.juaracoding.tests.LoginTest">
+        <test-method is-config="true" signature="setUp(java.lang.reflect.Method)[pri:0, instance:com.juaracoding.tests.LoginTest@72967906]" started-at="2026-06-04T16:45:17 ICT" name="setUp" finished-at="2026-06-04T16:45:20 ICT" duration-ms="2904" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[public void com.juaracoding.tests.LoginTest.testLoginValidCredentials()]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="testLoginValidCredentials()[pri:1, instance:com.juaracoding.tests.LoginTest@72967906]" started-at="2026-06-04T16:45:20 ICT" name="testLoginValidCredentials" description="Login sukses dengan username dan password yang valid" finished-at="2026-06-04T16:45:21 ICT" duration-ms="790" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testLoginValidCredentials -->
+        <test-method is-config="true" signature="tearDown(org.testng.ITestResult)[pri:0, instance:com.juaracoding.tests.LoginTest@72967906]" started-at="2026-06-04T16:45:21 ICT" name="tearDown" finished-at="2026-06-04T16:45:21 ICT" duration-ms="370" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=testLoginValidCredentials status=SUCCESS method=LoginTest.testLoginValidCredentials()[pri:1, instance:com.juaracoding.tests.LoginTest@72967906] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp(java.lang.reflect.Method)[pri:0, instance:com.juaracoding.tests.LoginTest@72967906]" started-at="2026-06-04T16:45:21 ICT" name="setUp" finished-at="2026-06-04T16:45:23 ICT" duration-ms="1521" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[public void com.juaracoding.tests.LoginTest.testLoginInvalidPassword()]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="testLoginInvalidPassword()[pri:2, instance:com.juaracoding.tests.LoginTest@72967906]" started-at="2026-06-04T16:45:23 ICT" name="testLoginInvalidPassword" description="Login gagal dengan password yang salah" finished-at="2026-06-04T16:45:23 ICT" duration-ms="668" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testLoginInvalidPassword -->
+        <test-method is-config="true" signature="tearDown(org.testng.ITestResult)[pri:0, instance:com.juaracoding.tests.LoginTest@72967906]" started-at="2026-06-04T16:45:23 ICT" name="tearDown" finished-at="2026-06-04T16:45:24 ICT" duration-ms="921" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=testLoginInvalidPassword status=SUCCESS method=LoginTest.testLoginInvalidPassword()[pri:2, instance:com.juaracoding.tests.LoginTest@72967906] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp(java.lang.reflect.Method)[pri:0, instance:com.juaracoding.tests.LoginTest@72967906]" started-at="2026-06-04T16:45:24 ICT" name="setUp" finished-at="2026-06-04T16:45:26 ICT" duration-ms="1647" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[public void com.juaracoding.tests.LoginTest.testLoginEmptyUsername()]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="testLoginEmptyUsername()[pri:3, instance:com.juaracoding.tests.LoginTest@72967906]" started-at="2026-06-04T16:45:26 ICT" name="testLoginEmptyUsername" description="Login gagal ketika username dikosongkan" finished-at="2026-06-04T16:45:26 ICT" duration-ms="590" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testLoginEmptyUsername -->
+        <test-method is-config="true" signature="tearDown(org.testng.ITestResult)[pri:0, instance:com.juaracoding.tests.LoginTest@72967906]" started-at="2026-06-04T16:45:26 ICT" name="tearDown" finished-at="2026-06-04T16:45:27 ICT" duration-ms="574" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=testLoginEmptyUsername status=SUCCESS method=LoginTest.testLoginEmptyUsername()[pri:3, instance:com.juaracoding.tests.LoginTest@72967906] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp(java.lang.reflect.Method)[pri:0, instance:com.juaracoding.tests.LoginTest@72967906]" started-at="2026-06-04T16:45:27 ICT" name="setUp" finished-at="2026-06-04T16:45:28 ICT" duration-ms="1454" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[public void com.juaracoding.tests.LoginTest.testLoginEmptyPassword()]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="testLoginEmptyPassword()[pri:4, instance:com.juaracoding.tests.LoginTest@72967906]" started-at="2026-06-04T16:45:28 ICT" name="testLoginEmptyPassword" description="Login gagal ketika password dikosongkan" finished-at="2026-06-04T16:45:29 ICT" duration-ms="562" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testLoginEmptyPassword -->
+        <test-method is-config="true" signature="tearDown(org.testng.ITestResult)[pri:0, instance:com.juaracoding.tests.LoginTest@72967906]" started-at="2026-06-04T16:45:29 ICT" name="tearDown" finished-at="2026-06-04T16:45:30 ICT" duration-ms="672" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=testLoginEmptyPassword status=SUCCESS method=LoginTest.testLoginEmptyPassword()[pri:4, instance:com.juaracoding.tests.LoginTest@72967906] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp(java.lang.reflect.Method)[pri:0, instance:com.juaracoding.tests.LoginTest@72967906]" started-at="2026-06-04T16:45:30 ICT" name="setUp" finished-at="2026-06-04T16:45:31 ICT" duration-ms="1373" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[public void com.juaracoding.tests.LoginTest.testLoginLockedOutUser()]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="testLoginLockedOutUser()[pri:5, instance:com.juaracoding.tests.LoginTest@72967906]" started-at="2026-06-04T16:45:31 ICT" name="testLoginLockedOutUser" description="Login gagal dengan akun yang dikunci" finished-at="2026-06-04T16:45:32 ICT" duration-ms="629" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testLoginLockedOutUser -->
+        <test-method is-config="true" signature="tearDown(org.testng.ITestResult)[pri:0, instance:com.juaracoding.tests.LoginTest@72967906]" started-at="2026-06-04T16:45:32 ICT" name="tearDown" finished-at="2026-06-04T16:45:32 ICT" duration-ms="498" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=testLoginLockedOutUser status=SUCCESS method=LoginTest.testLoginLockedOutUser()[pri:5, instance:com.juaracoding.tests.LoginTest@72967906] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- com.juaracoding.tests.LoginTest -->
+    </test> <!-- Fitur 1 - Login Test -->
+    <test started-at="2026-06-04T16:45:32 ICT" name="Fitur 2 - Sort Test" finished-at="2026-06-04T16:45:44 ICT" duration-ms="11566">
+      <class name="com.juaracoding.tests.SortTest">
+        <test-method is-config="true" signature="setUp(java.lang.reflect.Method)[pri:0, instance:com.juaracoding.tests.SortTest@45752059]" started-at="2026-06-04T16:45:32 ICT" name="setUp" finished-at="2026-06-04T16:45:34 ICT" duration-ms="1344" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[public void com.juaracoding.tests.SortTest.testSortNameZToA()]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method is-config="true" signature="loginBeforeTest()[pri:0, instance:com.juaracoding.tests.SortTest@45752059]" started-at="2026-06-04T16:45:34 ICT" name="loginBeforeTest" finished-at="2026-06-04T16:45:34 ICT" duration-ms="638" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- loginBeforeTest -->
+        <test-method signature="testSortNameZToA()[pri:1, instance:com.juaracoding.tests.SortTest@45752059]" started-at="2026-06-04T16:45:34 ICT" name="testSortNameZToA" description="Sort produk Name Z ke A, verifikasi urutan leksikografis" finished-at="2026-06-04T16:45:34 ICT" duration-ms="237" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testSortNameZToA -->
+        <test-method is-config="true" signature="tearDown(org.testng.ITestResult)[pri:0, instance:com.juaracoding.tests.SortTest@45752059]" started-at="2026-06-04T16:45:34 ICT" name="tearDown" finished-at="2026-06-04T16:45:35 ICT" duration-ms="755" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=testSortNameZToA status=SUCCESS method=SortTest.testSortNameZToA()[pri:1, instance:com.juaracoding.tests.SortTest@45752059] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp(java.lang.reflect.Method)[pri:0, instance:com.juaracoding.tests.SortTest@45752059]" started-at="2026-06-04T16:45:35 ICT" name="setUp" finished-at="2026-06-04T16:45:37 ICT" duration-ms="1506" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[public void com.juaracoding.tests.SortTest.testSortPriceLowToHigh()]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method is-config="true" signature="loginBeforeTest()[pri:0, instance:com.juaracoding.tests.SortTest@45752059]" started-at="2026-06-04T16:45:37 ICT" name="loginBeforeTest" finished-at="2026-06-04T16:45:37 ICT" duration-ms="604" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- loginBeforeTest -->
+        <test-method signature="testSortPriceLowToHigh()[pri:2, instance:com.juaracoding.tests.SortTest@45752059]" started-at="2026-06-04T16:45:37 ICT" name="testSortPriceLowToHigh" description="Sort produk Price Low to High, verifikasi urutan numerik" finished-at="2026-06-04T16:45:37 ICT" duration-ms="190" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testSortPriceLowToHigh -->
+        <test-method is-config="true" signature="tearDown(org.testng.ITestResult)[pri:0, instance:com.juaracoding.tests.SortTest@45752059]" started-at="2026-06-04T16:45:37 ICT" name="tearDown" finished-at="2026-06-04T16:45:38 ICT" duration-ms="696" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=testSortPriceLowToHigh status=SUCCESS method=SortTest.testSortPriceLowToHigh()[pri:2, instance:com.juaracoding.tests.SortTest@45752059] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp(java.lang.reflect.Method)[pri:0, instance:com.juaracoding.tests.SortTest@45752059]" started-at="2026-06-04T16:45:38 ICT" name="setUp" finished-at="2026-06-04T16:45:39 ICT" duration-ms="1275" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[public void com.juaracoding.tests.SortTest.testSortNameAToZ()]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method is-config="true" signature="loginBeforeTest()[pri:0, instance:com.juaracoding.tests.SortTest@45752059]" started-at="2026-06-04T16:45:39 ICT" name="loginBeforeTest" finished-at="2026-06-04T16:45:40 ICT" duration-ms="584" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- loginBeforeTest -->
+        <test-method signature="testSortNameAToZ()[pri:3, instance:com.juaracoding.tests.SortTest@45752059]" started-at="2026-06-04T16:45:40 ICT" name="testSortNameAToZ" description="Sort produk Name A ke Z, verifikasi urutan leksikografis" finished-at="2026-06-04T16:45:40 ICT" duration-ms="216" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testSortNameAToZ -->
+        <test-method is-config="true" signature="tearDown(org.testng.ITestResult)[pri:0, instance:com.juaracoding.tests.SortTest@45752059]" started-at="2026-06-04T16:45:40 ICT" name="tearDown" finished-at="2026-06-04T16:45:41 ICT" duration-ms="802" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=testSortNameAToZ status=SUCCESS method=SortTest.testSortNameAToZ()[pri:3, instance:com.juaracoding.tests.SortTest@45752059] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp(java.lang.reflect.Method)[pri:0, instance:com.juaracoding.tests.SortTest@45752059]" started-at="2026-06-04T16:45:41 ICT" name="setUp" finished-at="2026-06-04T16:45:42 ICT" duration-ms="1414" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[public void com.juaracoding.tests.SortTest.testSortPriceHighToLow()]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method is-config="true" signature="loginBeforeTest()[pri:0, instance:com.juaracoding.tests.SortTest@45752059]" started-at="2026-06-04T16:45:42 ICT" name="loginBeforeTest" finished-at="2026-06-04T16:45:43 ICT" duration-ms="727" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- loginBeforeTest -->
+        <test-method signature="testSortPriceHighToLow()[pri:4, instance:com.juaracoding.tests.SortTest@45752059]" started-at="2026-06-04T16:45:43 ICT" name="testSortPriceHighToLow" description="Sort produk Price High to Low, verifikasi urutan numerik" finished-at="2026-06-04T16:45:43 ICT" duration-ms="168" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testSortPriceHighToLow -->
+        <test-method is-config="true" signature="tearDown(org.testng.ITestResult)[pri:0, instance:com.juaracoding.tests.SortTest@45752059]" started-at="2026-06-04T16:45:43 ICT" name="tearDown" finished-at="2026-06-04T16:45:44 ICT" duration-ms="393" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=testSortPriceHighToLow status=SUCCESS method=SortTest.testSortPriceHighToLow()[pri:4, instance:com.juaracoding.tests.SortTest@45752059] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- com.juaracoding.tests.SortTest -->
+    </test> <!-- Fitur 2 - Sort Test -->
+    <test started-at="2026-06-04T16:45:44 ICT" name="Fitur 3 - Checkout Test" finished-at="2026-06-04T16:45:57 ICT" duration-ms="12848">
+      <class name="com.juaracoding.tests.CheckoutTest">
+        <test-method is-config="true" signature="initReport()[pri:0, instance:com.juaracoding.tests.CheckoutTest@7e6f74c]" started-at="2026-06-04T16:45:17 ICT" name="initReport" finished-at="2026-06-04T16:45:17 ICT" duration-ms="262" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- initReport -->
+        <test-method is-config="true" signature="setUp(java.lang.reflect.Method)[pri:0, instance:com.juaracoding.tests.CheckoutTest@7e6f74c]" started-at="2026-06-04T16:45:44 ICT" name="setUp" finished-at="2026-06-04T16:45:45 ICT" duration-ms="1448" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[public void com.juaracoding.tests.CheckoutTest.testCheckoutFullFlow()]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method is-config="true" signature="loginBeforeTest()[pri:0, instance:com.juaracoding.tests.CheckoutTest@7e6f74c]" started-at="2026-06-04T16:45:45 ICT" name="loginBeforeTest" finished-at="2026-06-04T16:45:46 ICT" duration-ms="626" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- loginBeforeTest -->
+        <test-method signature="testCheckoutFullFlow()[pri:1, instance:com.juaracoding.tests.CheckoutTest@7e6f74c]" started-at="2026-06-04T16:45:46 ICT" name="testCheckoutFullFlow" description="Alur checkout lengkap: 2 produk, isi data, selesaikan pembelian" finished-at="2026-06-04T16:45:47 ICT" duration-ms="1024" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testCheckoutFullFlow -->
+        <test-method is-config="true" signature="tearDown(org.testng.ITestResult)[pri:0, instance:com.juaracoding.tests.CheckoutTest@7e6f74c]" started-at="2026-06-04T16:45:47 ICT" name="tearDown" finished-at="2026-06-04T16:45:47 ICT" duration-ms="430" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=testCheckoutFullFlow status=SUCCESS method=CheckoutTest.testCheckoutFullFlow()[pri:1, instance:com.juaracoding.tests.CheckoutTest@7e6f74c] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp(java.lang.reflect.Method)[pri:0, instance:com.juaracoding.tests.CheckoutTest@7e6f74c]" started-at="2026-06-04T16:45:47 ICT" name="setUp" finished-at="2026-06-04T16:45:49 ICT" duration-ms="1542" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[public void com.juaracoding.tests.CheckoutTest.testCheckoutEmptyFirstName()]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method is-config="true" signature="loginBeforeTest()[pri:0, instance:com.juaracoding.tests.CheckoutTest@7e6f74c]" started-at="2026-06-04T16:45:49 ICT" name="loginBeforeTest" finished-at="2026-06-04T16:45:49 ICT" duration-ms="543" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- loginBeforeTest -->
+        <test-method signature="testCheckoutEmptyFirstName()[pri:2, instance:com.juaracoding.tests.CheckoutTest@7e6f74c]" started-at="2026-06-04T16:45:49 ICT" name="testCheckoutEmptyFirstName" description="Checkout gagal saat First Name dikosongkan" finished-at="2026-06-04T16:45:50 ICT" duration-ms="660" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testCheckoutEmptyFirstName -->
+        <test-method is-config="true" signature="tearDown(org.testng.ITestResult)[pri:0, instance:com.juaracoding.tests.CheckoutTest@7e6f74c]" started-at="2026-06-04T16:45:50 ICT" name="tearDown" finished-at="2026-06-04T16:45:50 ICT" duration-ms="450" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=testCheckoutEmptyFirstName status=SUCCESS method=CheckoutTest.testCheckoutEmptyFirstName()[pri:2, instance:com.juaracoding.tests.CheckoutTest@7e6f74c] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp(java.lang.reflect.Method)[pri:0, instance:com.juaracoding.tests.CheckoutTest@7e6f74c]" started-at="2026-06-04T16:45:50 ICT" name="setUp" finished-at="2026-06-04T16:45:52 ICT" duration-ms="1302" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[public void com.juaracoding.tests.CheckoutTest.testCheckoutEmptyPostalCode()]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method is-config="true" signature="loginBeforeTest()[pri:0, instance:com.juaracoding.tests.CheckoutTest@7e6f74c]" started-at="2026-06-04T16:45:52 ICT" name="loginBeforeTest" finished-at="2026-06-04T16:45:52 ICT" duration-ms="584" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- loginBeforeTest -->
+        <test-method signature="testCheckoutEmptyPostalCode()[pri:3, instance:com.juaracoding.tests.CheckoutTest@7e6f74c]" started-at="2026-06-04T16:45:52 ICT" name="testCheckoutEmptyPostalCode" description="Checkout gagal saat Postal Code dikosongkan" finished-at="2026-06-04T16:45:53 ICT" duration-ms="633" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testCheckoutEmptyPostalCode -->
+        <test-method is-config="true" signature="tearDown(org.testng.ITestResult)[pri:0, instance:com.juaracoding.tests.CheckoutTest@7e6f74c]" started-at="2026-06-04T16:45:53 ICT" name="tearDown" finished-at="2026-06-04T16:45:53 ICT" duration-ms="345" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=testCheckoutEmptyPostalCode status=SUCCESS method=CheckoutTest.testCheckoutEmptyPostalCode()[pri:3, instance:com.juaracoding.tests.CheckoutTest@7e6f74c] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp(java.lang.reflect.Method)[pri:0, instance:com.juaracoding.tests.CheckoutTest@7e6f74c]" started-at="2026-06-04T16:45:53 ICT" name="setUp" finished-at="2026-06-04T16:45:55 ICT" duration-ms="1371" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[public void com.juaracoding.tests.CheckoutTest.testCheckoutWithThreeProducts()]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method is-config="true" signature="loginBeforeTest()[pri:0, instance:com.juaracoding.tests.CheckoutTest@7e6f74c]" started-at="2026-06-04T16:45:55 ICT" name="loginBeforeTest" finished-at="2026-06-04T16:45:55 ICT" duration-ms="562" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- loginBeforeTest -->
+        <test-method signature="testCheckoutWithThreeProducts()[pri:4, instance:com.juaracoding.tests.CheckoutTest@7e6f74c]" started-at="2026-06-04T16:45:55 ICT" name="testCheckoutWithThreeProducts" description="Checkout berhasil dengan 3 produk berbeda" finished-at="2026-06-04T16:45:56 ICT" duration-ms="978" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testCheckoutWithThreeProducts -->
+        <test-method is-config="true" signature="tearDown(org.testng.ITestResult)[pri:0, instance:com.juaracoding.tests.CheckoutTest@7e6f74c]" started-at="2026-06-04T16:45:56 ICT" name="tearDown" finished-at="2026-06-04T16:45:57 ICT" duration-ms="342" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=testCheckoutWithThreeProducts status=SUCCESS method=CheckoutTest.testCheckoutWithThreeProducts()[pri:4, instance:com.juaracoding.tests.CheckoutTest@7e6f74c] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="tearDownReport()[pri:0, instance:com.juaracoding.tests.CheckoutTest@7e6f74c]" started-at="2026-06-04T16:45:57 ICT" name="tearDownReport" finished-at="2026-06-04T16:45:57 ICT" duration-ms="318" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDownReport -->
+      </class> <!-- com.juaracoding.tests.CheckoutTest -->
+    </test> <!-- Fitur 3 - Checkout Test -->
+  </suite> <!-- SauceDemo Automation Suite -->
+</testng-results>

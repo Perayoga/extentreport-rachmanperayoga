@@ -1,0 +1,6 @@
+com\juaracoding\pages\CartPage.class
+com\juaracoding\pages\LoginPage.class
+com\juaracoding\base\BaseTest.class
+com\juaracoding\pages\InventoryPage.class
+com\juaracoding\pages\CheckoutPage.class
+com\juaracoding\utils\ExtentReportManager.class

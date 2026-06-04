@@ -1,0 +1,826 @@
+<!DOCTYPE html>
+
+<html>
+  <head>
+  <meta charset='utf-8'>
+  <title>TestNG reports</title>
+
+    <link type="text/css" href="testng-reports1.css" rel="stylesheet" id="ultra" />
+    <link type="text/css" href="testng-reports.css" rel="stylesheet" id="retro" disabled="false"/>
+    <script type="text/javascript" src="jquery-3.6.0.min.js"></script>
+    <script type="text/javascript" src="testng-reports.js"></script>
+    <script type="text/javascript" src="https://www.google.com/jsapi"></script>
+    <script type='text/javascript'>
+      google.load('visualization', '1', {packages:['table']});
+      google.setOnLoadCallback(drawTable);
+      var suiteTableInitFunctions = new Array();
+      var suiteTableData = new Array();
+    </script>
+    <!--
+      <script type="text/javascript" src="jquery-ui/js/jquery-ui-1.8.16.custom.min.js"></script>
+     -->
+  </head>
+
+  <body>    <div class="top-banner-root">
+      <span class="top-banner-title-font">Test results</span>
+      <button id="button" class="button">Switch Retro Theme</button> <!-- button -->
+      <br/>
+      <span class="top-banner-font-1">1 suite</span>
+    </div> <!-- top-banner-root -->
+    <div class="navigator-root">
+      <div class="navigator-suite-header">
+        <span>All suites</span>
+        <a href="#" title="Collapse/expand all the suites" class="collapse-all-link">
+          <img src="collapseall.gif" class="collapse-all-icon">
+          </img> <!-- collapse-all-icon -->
+        </a> <!-- collapse-all-link -->
+      </div> <!-- navigator-suite-header -->
+      <div class="suite">
+        <div class="rounded-window">
+          <div class="suite-header light-rounded-window-top">
+            <a href="#" panel-name="suite-SauceDemo_Automation_Suite" class="navigator-link">
+              <span class="suite-name border-passed">SauceDemo Automation Suite</span>
+            </a> <!-- navigator-link -->
+          </div> <!-- suite-header light-rounded-window-top -->
+          <div class="navigator-suite-content">
+            <div class="suite-section-title">
+              <span>Info</span>
+            </div> <!-- suite-section-title -->
+            <div class="suite-section-content">
+              <ul>
+                <li>
+                  <a href="#" panel-name="test-xml-SauceDemo_Automation_Suite" class="navigator-link ">
+                    <span>C:\Users\rachm\Projects\automation\sqa\extentreport-rachmanperayoga\testng.xml</span>
+                  </a> <!-- navigator-link  -->
+                </li>
+                <li>
+                  <a href="#" panel-name="testlist-SauceDemo_Automation_Suite" class="navigator-link ">
+                    <span class="test-stats">3 tests</span>
+                  </a> <!-- navigator-link  -->
+                </li>
+                <li>
+                  <a href="#" panel-name="group-SauceDemo_Automation_Suite" class="navigator-link ">
+                    <span>5 groups</span>
+                  </a> <!-- navigator-link  -->
+                </li>
+                <li>
+                  <a href="#" panel-name="times-SauceDemo_Automation_Suite" class="navigator-link ">
+                    <span>Times</span>
+                  </a> <!-- navigator-link  -->
+                </li>
+                <li>
+                  <a href="#" panel-name="reporter-SauceDemo_Automation_Suite" class="navigator-link ">
+                    <span>Reporter output</span>
+                  </a> <!-- navigator-link  -->
+                </li>
+                <li>
+                  <a href="#" panel-name="ignored-methods-SauceDemo_Automation_Suite" class="navigator-link ">
+                    <span>Ignored methods</span>
+                  </a> <!-- navigator-link  -->
+                </li>
+                <li>
+                  <a href="#" panel-name="chronological-SauceDemo_Automation_Suite" class="navigator-link ">
+                    <span>Chronological view</span>
+                  </a> <!-- navigator-link  -->
+                </li>
+              </ul>
+            </div> <!-- suite-section-content -->
+            <div class="result-section">
+              <div class="suite-section-title">
+                <span>Results</span>
+              </div> <!-- suite-section-title -->
+              <div class="suite-section-content">
+                <ul>
+                  <li>
+                    <span class="method-stats">13 methods,   13 passed</span>
+                  </li>
+                  <li>
+                    <span class="method-list-title passed">Passed methods</span>
+                    <span class="show-or-hide-methods passed">
+                      <a href="#" panel-name="suite-SauceDemo_Automation_Suite" class="hide-methods passed suite-SauceDemo_Automation_Suite"> (hide)</a> <!-- hide-methods passed suite-SauceDemo_Automation_Suite -->
+                      <a href="#" panel-name="suite-SauceDemo_Automation_Suite" class="show-methods passed suite-SauceDemo_Automation_Suite"> (show)</a> <!-- show-methods passed suite-SauceDemo_Automation_Suite -->
+                    </span>
+                    <div class="method-list-content passed suite-SauceDemo_Automation_Suite">
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-SauceDemo_Automation_Suite" title="com.juaracoding.tests.CheckoutTest" class="method navigator-link" hash-for-method="testCheckoutEmptyFirstName">testCheckoutEmptyFirstName</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-SauceDemo_Automation_Suite" title="com.juaracoding.tests.CheckoutTest" class="method navigator-link" hash-for-method="testCheckoutEmptyPostalCode">testCheckoutEmptyPostalCode</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-SauceDemo_Automation_Suite" title="com.juaracoding.tests.CheckoutTest" class="method navigator-link" hash-for-method="testCheckoutFullFlow">testCheckoutFullFlow</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-SauceDemo_Automation_Suite" title="com.juaracoding.tests.CheckoutTest" class="method navigator-link" hash-for-method="testCheckoutWithThreeProducts">testCheckoutWithThreeProducts</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-SauceDemo_Automation_Suite" title="com.juaracoding.tests.LoginTest" class="method navigator-link" hash-for-method="testLoginEmptyPassword">testLoginEmptyPassword</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-SauceDemo_Automation_Suite" title="com.juaracoding.tests.LoginTest" class="method navigator-link" hash-for-method="testLoginEmptyUsername">testLoginEmptyUsername</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-SauceDemo_Automation_Suite" title="com.juaracoding.tests.LoginTest" class="method navigator-link" hash-for-method="testLoginInvalidPassword">testLoginInvalidPassword</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-SauceDemo_Automation_Suite" title="com.juaracoding.tests.LoginTest" class="method navigator-link" hash-for-method="testLoginLockedOutUser">testLoginLockedOutUser</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-SauceDemo_Automation_Suite" title="com.juaracoding.tests.LoginTest" class="method navigator-link" hash-for-method="testLoginValidCredentials">testLoginValidCredentials</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-SauceDemo_Automation_Suite" title="com.juaracoding.tests.SortTest" class="method navigator-link" hash-for-method="testSortNameAToZ">testSortNameAToZ</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-SauceDemo_Automation_Suite" title="com.juaracoding.tests.SortTest" class="method navigator-link" hash-for-method="testSortNameZToA">testSortNameZToA</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-SauceDemo_Automation_Suite" title="com.juaracoding.tests.SortTest" class="method navigator-link" hash-for-method="testSortPriceHighToLow">testSortPriceHighToLow</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-SauceDemo_Automation_Suite" title="com.juaracoding.tests.SortTest" class="method navigator-link" hash-for-method="testSortPriceLowToHigh">testSortPriceLowToHigh</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                    </div> <!-- method-list-content passed suite-SauceDemo_Automation_Suite -->
+                  </li>
+                </ul>
+              </div> <!-- suite-section-content -->
+            </div> <!-- result-section -->
+          </div> <!-- navigator-suite-content -->
+        </div> <!-- rounded-window -->
+      </div> <!-- suite -->
+    </div> <!-- navigator-root -->
+    <div class="wrapper">
+      <div class="main-panel-root">
+        <div panel-name="suite-SauceDemo_Automation_Suite" class="panel SauceDemo_Automation_Suite">
+          <div class="suite-SauceDemo_Automation_Suite-class-passed">
+            <div class="main-panel-header rounded-window-top">
+              <img src="passed.png"/>
+              <span class="class-name">com.juaracoding.tests.LoginTest</span>
+            </div> <!-- main-panel-header rounded-window-top -->
+            <div class="main-panel-content rounded-window-bottom">
+              <div class="method">
+                <div class="method-content">
+                  <a name="testLoginEmptyPassword">
+                  </a> <!-- testLoginEmptyPassword -->
+                  <span class="method-name">testLoginEmptyPassword</span>
+                  <em>
+(Login gagal ketika password dikosongkan)                  </em>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="testLoginEmptyUsername">
+                  </a> <!-- testLoginEmptyUsername -->
+                  <span class="method-name">testLoginEmptyUsername</span>
+                  <em>
+(Login gagal ketika username dikosongkan)                  </em>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="testLoginInvalidPassword">
+                  </a> <!-- testLoginInvalidPassword -->
+                  <span class="method-name">testLoginInvalidPassword</span>
+                  <em>
+(Login gagal dengan password yang salah)                  </em>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="testLoginLockedOutUser">
+                  </a> <!-- testLoginLockedOutUser -->
+                  <span class="method-name">testLoginLockedOutUser</span>
+                  <em>
+(Login gagal dengan akun yang dikunci)                  </em>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="testLoginValidCredentials">
+                  </a> <!-- testLoginValidCredentials -->
+                  <span class="method-name">testLoginValidCredentials</span>
+                  <em>
+(Login sukses dengan username dan password yang valid)                  </em>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+            </div> <!-- main-panel-content rounded-window-bottom -->
+          </div> <!-- suite-SauceDemo_Automation_Suite-class-passed -->
+          <div class="suite-SauceDemo_Automation_Suite-class-passed">
+            <div class="main-panel-header rounded-window-top">
+              <img src="passed.png"/>
+              <span class="class-name">com.juaracoding.tests.CheckoutTest</span>
+            </div> <!-- main-panel-header rounded-window-top -->
+            <div class="main-panel-content rounded-window-bottom">
+              <div class="method">
+                <div class="method-content">
+                  <a name="testCheckoutEmptyFirstName">
+                  </a> <!-- testCheckoutEmptyFirstName -->
+                  <span class="method-name">testCheckoutEmptyFirstName</span>
+                  <em>
+(Checkout gagal saat First Name dikosongkan)                  </em>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="testCheckoutEmptyPostalCode">
+                  </a> <!-- testCheckoutEmptyPostalCode -->
+                  <span class="method-name">testCheckoutEmptyPostalCode</span>
+                  <em>
+(Checkout gagal saat Postal Code dikosongkan)                  </em>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="testCheckoutFullFlow">
+                  </a> <!-- testCheckoutFullFlow -->
+                  <span class="method-name">testCheckoutFullFlow</span>
+                  <em>
+(Alur checkout lengkap: 2 produk, isi data, selesaikan pembelian)                  </em>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="testCheckoutWithThreeProducts">
+                  </a> <!-- testCheckoutWithThreeProducts -->
+                  <span class="method-name">testCheckoutWithThreeProducts</span>
+                  <em>
+(Checkout berhasil dengan 3 produk berbeda)                  </em>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+            </div> <!-- main-panel-content rounded-window-bottom -->
+          </div> <!-- suite-SauceDemo_Automation_Suite-class-passed -->
+          <div class="suite-SauceDemo_Automation_Suite-class-passed">
+            <div class="main-panel-header rounded-window-top">
+              <img src="passed.png"/>
+              <span class="class-name">com.juaracoding.tests.SortTest</span>
+            </div> <!-- main-panel-header rounded-window-top -->
+            <div class="main-panel-content rounded-window-bottom">
+              <div class="method">
+                <div class="method-content">
+                  <a name="testSortNameAToZ">
+                  </a> <!-- testSortNameAToZ -->
+                  <span class="method-name">testSortNameAToZ</span>
+                  <em>
+(Sort produk Name A ke Z, verifikasi urutan leksikografis)                  </em>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="testSortNameZToA">
+                  </a> <!-- testSortNameZToA -->
+                  <span class="method-name">testSortNameZToA</span>
+                  <em>
+(Sort produk Name Z ke A, verifikasi urutan leksikografis)                  </em>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="testSortPriceHighToLow">
+                  </a> <!-- testSortPriceHighToLow -->
+                  <span class="method-name">testSortPriceHighToLow</span>
+                  <em>
+(Sort produk Price High to Low, verifikasi urutan numerik)                  </em>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="testSortPriceLowToHigh">
+                  </a> <!-- testSortPriceLowToHigh -->
+                  <span class="method-name">testSortPriceLowToHigh</span>
+                  <em>
+(Sort produk Price Low to High, verifikasi urutan numerik)                  </em>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+            </div> <!-- main-panel-content rounded-window-bottom -->
+          </div> <!-- suite-SauceDemo_Automation_Suite-class-passed -->
+        </div> <!-- panel SauceDemo_Automation_Suite -->
+        <div panel-name="test-xml-SauceDemo_Automation_Suite" class="panel">
+          <div class="main-panel-header rounded-window-top">
+            <span class="header-content">C:\Users\rachm\Projects\automation\sqa\extentreport-rachmanperayoga\testng.xml</span>
+          </div> <!-- main-panel-header rounded-window-top -->
+          <div class="main-panel-content rounded-window-bottom">
+            <pre>
+&lt;?xml version=&quot;1.0&quot; encoding=&quot;UTF-8&quot;?&gt;
+&lt;!DOCTYPE suite SYSTEM &quot;https://testng.org/testng-1.0.dtd&quot;&gt;
+&lt;suite thread-count=&quot;1&quot; name=&quot;SauceDemo Automation Suite&quot; guice-stage=&quot;DEVELOPMENT&quot; verbose=&quot;0&quot;&gt;
+  &lt;parameter name=&quot;baseUrl&quot; value=&quot;https://www.saucedemo.com/&quot;/&gt;
+  &lt;parameter name=&quot;browser&quot; value=&quot;chrome&quot;/&gt;
+  &lt;test thread-count=&quot;1&quot; name=&quot;Fitur 1 - Login Test&quot; verbose=&quot;0&quot;&gt;
+    &lt;groups&gt;
+      &lt;run&gt;
+        &lt;include name=&quot;login&quot;/&gt;
+      &lt;/run&gt;
+    &lt;/groups&gt;
+    &lt;classes&gt;
+      &lt;class name=&quot;com.juaracoding.tests.LoginTest&quot;/&gt;
+    &lt;/classes&gt;
+  &lt;/test&gt; &lt;!-- Fitur 1 - Login Test --&gt;
+  &lt;test thread-count=&quot;1&quot; name=&quot;Fitur 2 - Sort Test&quot; verbose=&quot;0&quot;&gt;
+    &lt;groups&gt;
+      &lt;run&gt;
+        &lt;include name=&quot;sort&quot;/&gt;
+      &lt;/run&gt;
+    &lt;/groups&gt;
+    &lt;classes&gt;
+      &lt;class name=&quot;com.juaracoding.tests.SortTest&quot;/&gt;
+    &lt;/classes&gt;
+  &lt;/test&gt; &lt;!-- Fitur 2 - Sort Test --&gt;
+  &lt;test thread-count=&quot;1&quot; name=&quot;Fitur 3 - Checkout Test&quot; verbose=&quot;0&quot;&gt;
+    &lt;groups&gt;
+      &lt;run&gt;
+        &lt;include name=&quot;checkout&quot;/&gt;
+      &lt;/run&gt;
+    &lt;/groups&gt;
+    &lt;classes&gt;
+      &lt;class name=&quot;com.juaracoding.tests.CheckoutTest&quot;/&gt;
+    &lt;/classes&gt;
+  &lt;/test&gt; &lt;!-- Fitur 3 - Checkout Test --&gt;
+&lt;/suite&gt; &lt;!-- SauceDemo Automation Suite --&gt;
+            </pre>
+          </div> <!-- main-panel-content rounded-window-bottom -->
+        </div> <!-- panel -->
+        <div panel-name="testlist-SauceDemo_Automation_Suite" class="panel">
+          <div class="main-panel-header rounded-window-top">
+            <span class="header-content">Tests for SauceDemo Automation Suite</span>
+          </div> <!-- main-panel-header rounded-window-top -->
+          <div class="main-panel-content rounded-window-bottom">
+            <ul>
+              <li>
+                <span class="test-name">Fitur 1 - Login Test (1 class)</span>
+              </li>
+              <li>
+                <span class="test-name">Fitur 2 - Sort Test (1 class)</span>
+              </li>
+              <li>
+                <span class="test-name">Fitur 3 - Checkout Test (1 class)</span>
+              </li>
+            </ul>
+          </div> <!-- main-panel-content rounded-window-bottom -->
+        </div> <!-- panel -->
+        <div panel-name="group-SauceDemo_Automation_Suite" class="panel">
+          <div class="main-panel-header rounded-window-top">
+            <span class="header-content">Groups for SauceDemo Automation Suite</span>
+          </div> <!-- main-panel-header rounded-window-top -->
+          <div class="main-panel-content rounded-window-bottom">
+            <div class="test-group">
+              <span class="test-group-name">checkout</span>
+              <br/>
+              <div class="method-in-group">
+                <span class="method-in-group-name">testCheckoutEmptyFirstName</span>
+                <br/>
+              </div> <!-- method-in-group -->
+              <div class="method-in-group">
+                <span class="method-in-group-name">testCheckoutEmptyPostalCode</span>
+                <br/>
+              </div> <!-- method-in-group -->
+              <div class="method-in-group">
+                <span class="method-in-group-name">testCheckoutFullFlow</span>
+                <br/>
+              </div> <!-- method-in-group -->
+              <div class="method-in-group">
+                <span class="method-in-group-name">testCheckoutWithThreeProducts</span>
+                <br/>
+              </div> <!-- method-in-group -->
+            </div> <!-- test-group -->
+            <div class="test-group">
+              <span class="test-group-name">login</span>
+              <br/>
+              <div class="method-in-group">
+                <span class="method-in-group-name">testLoginEmptyPassword</span>
+                <br/>
+              </div> <!-- method-in-group -->
+              <div class="method-in-group">
+                <span class="method-in-group-name">testLoginEmptyUsername</span>
+                <br/>
+              </div> <!-- method-in-group -->
+              <div class="method-in-group">
+                <span class="method-in-group-name">testLoginInvalidPassword</span>
+                <br/>
+              </div> <!-- method-in-group -->
+              <div class="method-in-group">
+                <span class="method-in-group-name">testLoginLockedOutUser</span>
+                <br/>
+              </div> <!-- method-in-group -->
+              <div class="method-in-group">
+                <span class="method-in-group-name">testLoginValidCredentials</span>
+                <br/>
+              </div> <!-- method-in-group -->
+            </div> <!-- test-group -->
+            <div class="test-group">
+              <span class="test-group-name">regression</span>
+              <br/>
+              <div class="method-in-group">
+                <span class="method-in-group-name">testCheckoutEmptyFirstName</span>
+                <br/>
+              </div> <!-- method-in-group -->
+              <div class="method-in-group">
+                <span class="method-in-group-name">testCheckoutEmptyPostalCode</span>
+                <br/>
+              </div> <!-- method-in-group -->
+              <div class="method-in-group">
+                <span class="method-in-group-name">testCheckoutWithThreeProducts</span>
+                <br/>
+              </div> <!-- method-in-group -->
+              <div class="method-in-group">
+                <span class="method-in-group-name">testLoginEmptyPassword</span>
+                <br/>
+              </div> <!-- method-in-group -->
+              <div class="method-in-group">
+                <span class="method-in-group-name">testLoginEmptyUsername</span>
+                <br/>
+              </div> <!-- method-in-group -->
+              <div class="method-in-group">
+                <span class="method-in-group-name">testLoginInvalidPassword</span>
+                <br/>
+              </div> <!-- method-in-group -->
+              <div class="method-in-group">
+                <span class="method-in-group-name">testLoginLockedOutUser</span>
+                <br/>
+              </div> <!-- method-in-group -->
+              <div class="method-in-group">
+                <span class="method-in-group-name">testSortNameAToZ</span>
+                <br/>
+              </div> <!-- method-in-group -->
+              <div class="method-in-group">
+                <span class="method-in-group-name">testSortPriceHighToLow</span>
+                <br/>
+              </div> <!-- method-in-group -->
+            </div> <!-- test-group -->
+            <div class="test-group">
+              <span class="test-group-name">smoke</span>
+              <br/>
+              <div class="method-in-group">
+                <span class="method-in-group-name">testCheckoutFullFlow</span>
+                <br/>
+              </div> <!-- method-in-group -->
+              <div class="method-in-group">
+                <span class="method-in-group-name">testLoginValidCredentials</span>
+                <br/>
+              </div> <!-- method-in-group -->
+              <div class="method-in-group">
+                <span class="method-in-group-name">testSortNameZToA</span>
+                <br/>
+              </div> <!-- method-in-group -->
+              <div class="method-in-group">
+                <span class="method-in-group-name">testSortPriceLowToHigh</span>
+                <br/>
+              </div> <!-- method-in-group -->
+            </div> <!-- test-group -->
+            <div class="test-group">
+              <span class="test-group-name">sort</span>
+              <br/>
+              <div class="method-in-group">
+                <span class="method-in-group-name">testSortNameAToZ</span>
+                <br/>
+              </div> <!-- method-in-group -->
+              <div class="method-in-group">
+                <span class="method-in-group-name">testSortNameZToA</span>
+                <br/>
+              </div> <!-- method-in-group -->
+              <div class="method-in-group">
+                <span class="method-in-group-name">testSortPriceHighToLow</span>
+                <br/>
+              </div> <!-- method-in-group -->
+              <div class="method-in-group">
+                <span class="method-in-group-name">testSortPriceLowToHigh</span>
+                <br/>
+              </div> <!-- method-in-group -->
+            </div> <!-- test-group -->
+          </div> <!-- main-panel-content rounded-window-bottom -->
+        </div> <!-- panel -->
+        <div panel-name="times-SauceDemo_Automation_Suite" class="panel">
+          <div class="main-panel-header rounded-window-top">
+            <span class="header-content">Times for SauceDemo Automation Suite</span>
+          </div> <!-- main-panel-header rounded-window-top -->
+          <div class="main-panel-content rounded-window-bottom">
+            <div class="times-div">
+              <script type="text/javascript">
+suiteTableInitFunctions.push('tableData_SauceDemo_Automation_Suite');
+function tableData_SauceDemo_Automation_Suite() {
+var data = new google.visualization.DataTable();
+data.addColumn('number', 'Number');
+data.addColumn('string', 'Method');
+data.addColumn('string', 'Class');
+data.addColumn('number', 'Time (ms)');
+data.addRows(13);
+data.setCell(0, 0, 0)
+data.setCell(0, 1, 'testCheckoutFullFlow')
+data.setCell(0, 2, 'com.juaracoding.tests.CheckoutTest')
+data.setCell(0, 3, 1024);
+data.setCell(1, 0, 1)
+data.setCell(1, 1, 'testCheckoutWithThreeProducts')
+data.setCell(1, 2, 'com.juaracoding.tests.CheckoutTest')
+data.setCell(1, 3, 978);
+data.setCell(2, 0, 2)
+data.setCell(2, 1, 'testLoginValidCredentials')
+data.setCell(2, 2, 'com.juaracoding.tests.LoginTest')
+data.setCell(2, 3, 790);
+data.setCell(3, 0, 3)
+data.setCell(3, 1, 'testLoginInvalidPassword')
+data.setCell(3, 2, 'com.juaracoding.tests.LoginTest')
+data.setCell(3, 3, 668);
+data.setCell(4, 0, 4)
+data.setCell(4, 1, 'testCheckoutEmptyFirstName')
+data.setCell(4, 2, 'com.juaracoding.tests.CheckoutTest')
+data.setCell(4, 3, 660);
+data.setCell(5, 0, 5)
+data.setCell(5, 1, 'testCheckoutEmptyPostalCode')
+data.setCell(5, 2, 'com.juaracoding.tests.CheckoutTest')
+data.setCell(5, 3, 633);
+data.setCell(6, 0, 6)
+data.setCell(6, 1, 'testLoginLockedOutUser')
+data.setCell(6, 2, 'com.juaracoding.tests.LoginTest')
+data.setCell(6, 3, 629);
+data.setCell(7, 0, 7)
+data.setCell(7, 1, 'testLoginEmptyUsername')
+data.setCell(7, 2, 'com.juaracoding.tests.LoginTest')
+data.setCell(7, 3, 590);
+data.setCell(8, 0, 8)
+data.setCell(8, 1, 'testLoginEmptyPassword')
+data.setCell(8, 2, 'com.juaracoding.tests.LoginTest')
+data.setCell(8, 3, 562);
+data.setCell(9, 0, 9)
+data.setCell(9, 1, 'testSortNameZToA')
+data.setCell(9, 2, 'com.juaracoding.tests.SortTest')
+data.setCell(9, 3, 237);
+data.setCell(10, 0, 10)
+data.setCell(10, 1, 'testSortNameAToZ')
+data.setCell(10, 2, 'com.juaracoding.tests.SortTest')
+data.setCell(10, 3, 216);
+data.setCell(11, 0, 11)
+data.setCell(11, 1, 'testSortPriceLowToHigh')
+data.setCell(11, 2, 'com.juaracoding.tests.SortTest')
+data.setCell(11, 3, 190);
+data.setCell(12, 0, 12)
+data.setCell(12, 1, 'testSortPriceHighToLow')
+data.setCell(12, 2, 'com.juaracoding.tests.SortTest')
+data.setCell(12, 3, 168);
+window.suiteTableData['SauceDemo_Automation_Suite']= { tableData: data, tableDiv: 'times-div-SauceDemo_Automation_Suite'}
+return data;
+}
+              </script>
+              <span class="suite-total-time">Total running time: 7 seconds</span>
+              <div id="times-div-SauceDemo_Automation_Suite">
+              </div> <!-- times-div-SauceDemo_Automation_Suite -->
+            </div> <!-- times-div -->
+          </div> <!-- main-panel-content rounded-window-bottom -->
+        </div> <!-- panel -->
+        <div panel-name="reporter-SauceDemo_Automation_Suite" class="panel">
+          <div class="main-panel-header rounded-window-top">
+            <span class="header-content">Reporter output for SauceDemo Automation Suite</span>
+          </div> <!-- main-panel-header rounded-window-top -->
+          <div class="main-panel-content rounded-window-bottom">
+          </div> <!-- main-panel-content rounded-window-bottom -->
+        </div> <!-- panel -->
+        <div panel-name="ignored-methods-SauceDemo_Automation_Suite" class="panel">
+          <div class="main-panel-header rounded-window-top">
+            <span class="header-content">0 ignored methods</span>
+          </div> <!-- main-panel-header rounded-window-top -->
+          <div class="main-panel-content rounded-window-bottom">
+          </div> <!-- main-panel-content rounded-window-bottom -->
+        </div> <!-- panel -->
+        <div panel-name="chronological-SauceDemo_Automation_Suite" class="panel">
+          <div class="main-panel-header rounded-window-top">
+            <span class="header-content">Methods in chronological order</span>
+          </div> <!-- main-panel-header rounded-window-top -->
+          <div class="main-panel-content rounded-window-bottom">
+            <div class="chronological-class">
+              <div class="chronological-class-name">com.juaracoding.tests.CheckoutTest</div> <!-- chronological-class-name -->
+              <div class="configuration-suite before">
+                <span class="method-name">initReport</span>
+                <span class="method-start">0 ms</span>
+              </div> <!-- configuration-suite before -->
+            </div> <!-- chronological-class -->
+            <div class="chronological-class">
+              <div class="chronological-class-name">com.juaracoding.tests.LoginTest</div> <!-- chronological-class-name -->
+              <div class="configuration-method before">
+                <span class="method-name">setUp(public void com.juaracoding.tests.LoginTest.testLoginValidCredentials())</span>
+                <span class="method-start">299 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <span class="method-name">testLoginValidCredentials</span>
+                <span class="method-start">3205 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method after">
+                <span class="method-name">tearDown([TestResult name=testLoginValidCredentials status=SUCCESS method=LoginTest.testLoginValidCredentials...)</span>
+                <span class="method-start">4001 ms</span>
+              </div> <!-- configuration-method after -->
+              <div class="configuration-method before">
+                <span class="method-name">setUp(public void com.juaracoding.tests.LoginTest.testLoginInvalidPassword())</span>
+                <span class="method-start">4392 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <span class="method-name">testLoginInvalidPassword</span>
+                <span class="method-start">5915 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method after">
+                <span class="method-name">tearDown([TestResult name=testLoginInvalidPassword status=SUCCESS method=LoginTest.testLoginInvalidPassword()...)</span>
+                <span class="method-start">6585 ms</span>
+              </div> <!-- configuration-method after -->
+              <div class="configuration-method before">
+                <span class="method-name">setUp(public void com.juaracoding.tests.LoginTest.testLoginEmptyUsername())</span>
+                <span class="method-start">7507 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <span class="method-name">testLoginEmptyUsername</span>
+                <span class="method-start">9155 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method after">
+                <span class="method-name">tearDown([TestResult name=testLoginEmptyUsername status=SUCCESS method=LoginTest.testLoginEmptyUsername()[pri...)</span>
+                <span class="method-start">9746 ms</span>
+              </div> <!-- configuration-method after -->
+              <div class="configuration-method before">
+                <span class="method-name">setUp(public void com.juaracoding.tests.LoginTest.testLoginEmptyPassword())</span>
+                <span class="method-start">10324 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <span class="method-name">testLoginEmptyPassword</span>
+                <span class="method-start">11778 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method after">
+                <span class="method-name">tearDown([TestResult name=testLoginEmptyPassword status=SUCCESS method=LoginTest.testLoginEmptyPassword()[pri...)</span>
+                <span class="method-start">12341 ms</span>
+              </div> <!-- configuration-method after -->
+              <div class="configuration-method before">
+                <span class="method-name">setUp(public void com.juaracoding.tests.LoginTest.testLoginLockedOutUser())</span>
+                <span class="method-start">13013 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <span class="method-name">testLoginLockedOutUser</span>
+                <span class="method-start">14388 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method after">
+                <span class="method-name">tearDown([TestResult name=testLoginLockedOutUser status=SUCCESS method=LoginTest.testLoginLockedOutUser()[pri...)</span>
+                <span class="method-start">15020 ms</span>
+              </div> <!-- configuration-method after -->
+            </div> <!-- chronological-class -->
+            <div class="chronological-class">
+              <div class="chronological-class-name">com.juaracoding.tests.SortTest</div> <!-- chronological-class-name -->
+              <div class="configuration-method before">
+                <span class="method-name">setUp(public void com.juaracoding.tests.SortTest.testSortNameZToA())</span>
+                <span class="method-start">15545 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="configuration-method before">
+                <span class="method-name">loginBeforeTest</span>
+                <span class="method-start">16890 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <span class="method-name">testSortNameZToA</span>
+                <span class="method-start">17528 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method after">
+                <span class="method-name">tearDown([TestResult name=testSortNameZToA status=SUCCESS method=SortTest.testSortNameZToA()[pri:1, instance:...)</span>
+                <span class="method-start">17766 ms</span>
+              </div> <!-- configuration-method after -->
+              <div class="configuration-method before">
+                <span class="method-name">setUp(public void com.juaracoding.tests.SortTest.testSortPriceLowToHigh())</span>
+                <span class="method-start">18522 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="configuration-method before">
+                <span class="method-name">loginBeforeTest</span>
+                <span class="method-start">20029 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <span class="method-name">testSortPriceLowToHigh</span>
+                <span class="method-start">20635 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method after">
+                <span class="method-name">tearDown([TestResult name=testSortPriceLowToHigh status=SUCCESS method=SortTest.testSortPriceLowToHigh()[pri:...)</span>
+                <span class="method-start">20825 ms</span>
+              </div> <!-- configuration-method after -->
+              <div class="configuration-method before">
+                <span class="method-name">setUp(public void com.juaracoding.tests.SortTest.testSortNameAToZ())</span>
+                <span class="method-start">21523 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="configuration-method before">
+                <span class="method-name">loginBeforeTest</span>
+                <span class="method-start">22798 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <span class="method-name">testSortNameAToZ</span>
+                <span class="method-start">23382 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method after">
+                <span class="method-name">tearDown([TestResult name=testSortNameAToZ status=SUCCESS method=SortTest.testSortNameAToZ()[pri:3, instance:...)</span>
+                <span class="method-start">23598 ms</span>
+              </div> <!-- configuration-method after -->
+              <div class="configuration-method before">
+                <span class="method-name">setUp(public void com.juaracoding.tests.SortTest.testSortPriceHighToLow())</span>
+                <span class="method-start">24403 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="configuration-method before">
+                <span class="method-name">loginBeforeTest</span>
+                <span class="method-start">25818 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <span class="method-name">testSortPriceHighToLow</span>
+                <span class="method-start">26545 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method after">
+                <span class="method-name">tearDown([TestResult name=testSortPriceHighToLow status=SUCCESS method=SortTest.testSortPriceHighToLow()[pri:...)</span>
+                <span class="method-start">26715 ms</span>
+              </div> <!-- configuration-method after -->
+            </div> <!-- chronological-class -->
+            <div class="chronological-class">
+              <div class="chronological-class-name">com.juaracoding.tests.CheckoutTest</div> <!-- chronological-class-name -->
+              <div class="configuration-method before">
+                <span class="method-name">setUp(public void com.juaracoding.tests.CheckoutTest.testCheckoutFullFlow())</span>
+                <span class="method-start">27117 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="configuration-method before">
+                <span class="method-name">loginBeforeTest</span>
+                <span class="method-start">28565 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <span class="method-name">testCheckoutFullFlow</span>
+                <span class="method-start">29191 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method after">
+                <span class="method-name">tearDown([TestResult name=testCheckoutFullFlow status=SUCCESS method=CheckoutTest.testCheckoutFullFlow()[pri:...)</span>
+                <span class="method-start">30215 ms</span>
+              </div> <!-- configuration-method after -->
+              <div class="configuration-method before">
+                <span class="method-name">setUp(public void com.juaracoding.tests.CheckoutTest.testCheckoutEmptyFirstName())</span>
+                <span class="method-start">30646 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="configuration-method before">
+                <span class="method-name">loginBeforeTest</span>
+                <span class="method-start">32188 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <span class="method-name">testCheckoutEmptyFirstName</span>
+                <span class="method-start">32732 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method after">
+                <span class="method-name">tearDown([TestResult name=testCheckoutEmptyFirstName status=SUCCESS method=CheckoutTest.testCheckoutEmptyFirs...)</span>
+                <span class="method-start">33393 ms</span>
+              </div> <!-- configuration-method after -->
+              <div class="configuration-method before">
+                <span class="method-name">setUp(public void com.juaracoding.tests.CheckoutTest.testCheckoutEmptyPostalCode())</span>
+                <span class="method-start">33843 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="configuration-method before">
+                <span class="method-name">loginBeforeTest</span>
+                <span class="method-start">35146 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <span class="method-name">testCheckoutEmptyPostalCode</span>
+                <span class="method-start">35731 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method after">
+                <span class="method-name">tearDown([TestResult name=testCheckoutEmptyPostalCode status=SUCCESS method=CheckoutTest.testCheckoutEmptyPos...)</span>
+                <span class="method-start">36364 ms</span>
+              </div> <!-- configuration-method after -->
+              <div class="configuration-method before">
+                <span class="method-name">setUp(public void com.juaracoding.tests.CheckoutTest.testCheckoutWithThreeProducts())</span>
+                <span class="method-start">36710 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="configuration-method before">
+                <span class="method-name">loginBeforeTest</span>
+                <span class="method-start">38082 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <span class="method-name">testCheckoutWithThreeProducts</span>
+                <span class="method-start">38644 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method after">
+                <span class="method-name">tearDown([TestResult name=testCheckoutWithThreeProducts status=SUCCESS method=CheckoutTest.testCheckoutWithTh...)</span>
+                <span class="method-start">39623 ms</span>
+              </div> <!-- configuration-method after -->
+              <div class="configuration-suite after">
+                <span class="method-name">tearDownReport</span>
+                <span class="method-start">39971 ms</span>
+              </div> <!-- configuration-suite after -->
+          </div> <!-- main-panel-content rounded-window-bottom -->
+        </div> <!-- panel -->
+      </div> <!-- main-panel-root -->
+    </div> <!-- wrapper -->
+  </body>
+<script type="text/javascript" src="testng-reports2.js"></script>
+</html>
